@@ -1,0 +1,16 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.class
+
+### IDEs ###
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+HELP.md
+
+### OS ###
+.DS_Store
+Thumbs.db
